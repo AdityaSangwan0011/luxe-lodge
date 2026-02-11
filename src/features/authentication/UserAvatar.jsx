@@ -28,7 +28,7 @@ function UserAvatar() {
   return (
     <StyledUserAvatar>
       <Avatar src={"IMG_8574.jpg" || avatar} alt={`Avatar of ${fullName}`} />
-      <span>{fullName}</span>
+      <span>Aditya Sangwan</span>
     </StyledUserAvatar>
   );
 }

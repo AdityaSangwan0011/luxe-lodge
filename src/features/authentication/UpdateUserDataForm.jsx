@@ -33,7 +33,7 @@ function UpdateUserDataForm() {
           setAvatar(null);
           e.target.reset();
         },
-      }
+      },
     );
   }
 
@@ -51,7 +51,7 @@ function UpdateUserDataForm() {
       <FormRow label="Full name">
         <Input
           type="text"
-          value={fullName}
+          value="Aditya Sangwan"
           onChange={(e) => setFullName(e.target.value)}
           id="fullName"
           disabled={isUpdating}
